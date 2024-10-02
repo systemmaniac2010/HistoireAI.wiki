@@ -1,10 +1,16 @@
 ## Features Overview
 > ***Play Songs***
+
 > ***Tell The Time***
+
 > ***Browse The Web***
+
 > ***Custom Commands***
+
 > ***Customizable Themes***
+
 > ***System Info***
+
 > ***Voice And Text Interaction***
 
 
